@@ -1,0 +1,191 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    overflow-x:hidden;
+    color:#333;
+}
+/* ================= HERO ================= */
+.hero{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 90px;
+    background:linear-gradient(to bottom,#ececec,#ffffff);
+    position:relative;
+    overflow:hidden;
+}
+/* Curved White Bottom */
+.hero::after{
+    content:"";
+    position:absolute;
+    width:180%;
+    height:300px;
+    background:white;
+    bottom:-170px;
+    left:-40%;
+    border-radius:50%;
+}
+.hero-left{
+    width:45%;
+    position:relative;
+    z-index:2;
+}
+.hero-right{
+    width:55%;
+    display:flex;
+    justify-content:flex-end;
+    position:relative;
+    z-index:2;
+}
+.logo{
+    width:320px;
+    margin-bottom:40px;
+}
+.hero h1{
+    font-size:20px;
+    letter-spacing:8px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+.tagline{
+    font-size:26px;
+    color:#7d7d7d;
+    margin-bottom:40px;
+}
+.buttons{
+    display:flex;
+    gap:20px;
+}
+.store-btn{
+    width:190px;
+    transition:.3s;
+}
+.store-btn:hover{
+    transform:scale(1.05);
+}
+.phones{
+    width:700px;
+    filter:drop-shadow(0 25px 25px rgba(0,0,0,.18));
+}
+/* ================= OTHER SECTIONS ================= */
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+.row-reverse{
+    flex-direction:row-reverse;
+}
+.section-text{
+    width:45%;
+}
+.section-img{
+    width:55%;
+    text-align:center;
+}
+.section-img img{
+    width:100%;
+    max-width:520px;
+    filter:drop-shadow(0 15px 25px rgba(0,0,0,.15));
+}
+.section-text h2{
+    font-size:40px;
+    letter-spacing:4px;
+    margin-bottom:20px;
+}
+.section-text p{
+    font-size:24px;
+    color:#777;
+    line-height:1.5;
+}
+.vectors{
+    width:380px;
+    margin-bottom:30px;
+}
+/* ================= FOOTER ================= */
+footer{
+    text-align:center;
+    padding:80px 20px;
+}
+footer p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+.footer-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-bottom:45px;
+}
+.contact{
+    color:#777;
+    font-size:18px;
+}
+.contact a{
+    color:#007bff;
+    text-decoration:none;
+    font-weight:bold;
+}
+.footer-logo{
+    width:120px;
+    margin-top:40px;
+}
+/* ================= RESPONSIVE ================= */
+@media(max-width:992px){
+.hero{
+    flex-direction:column;
+    text-align:center;
+    padding:60px 30px;
+}
+.hero-left,
+.hero-right{
+    width:100%;
+}
+.hero-right{
+    justify-content:center;
+    margin-top:50px;
+}
+.phones{
+    width:450px;
+}
+.container{
+    flex-direction:column;
+    text-align:center;
+}
+.row-reverse{
+    flex-direction:column;
+}
+.section-text,
+.section-img{
+    width:100%;
+}
+.buttons,
+.footer-buttons{
+    justify-content:center;
+}
+.logo{
+    width:250px;
+}
+.hero h1{
+    font-size:22px;
+    letter-spacing:4px;
+}
+.tagline{
+    font-size:22px;
+}
+.store-btn{
+    width:160px;
+}
+}
